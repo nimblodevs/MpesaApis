@@ -1,0 +1,1 @@
+ALTER TABLE "mpesa_stk_requests" ADD CONSTRAINT "mpesa_stk_requests_status_check" CHECK ("mpesa_stk_requests"."status" in ('pending', 'success', 'failed'));
